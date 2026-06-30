@@ -89,15 +89,16 @@ npm run build
 ---
 
 ## Screenshots
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/244e99b0-97cf-418e-98f1-cd7aca77e339" />
 
-You can add screenshots of the following sections:
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/e72f03bc-a98c-4564-b5e2-883708b92e93" />
 
-- Home Page
-- Features Section
-- About Section
-- Chat Interface
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/e628b63f-2610-437f-894a-1c682adfedbe" />
 
----
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/8e187113-3661-4072-bf39-a542b2eabc72" />
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/b481616c-7cea-4ecd-a0c0-4375c3adb9e5" />
+
 
 ## Learning Outcomes
 
